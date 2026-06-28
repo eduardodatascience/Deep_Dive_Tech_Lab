@@ -1,7 +1,11 @@
 # CRISP-DM - Fase 1: Entendimento do Negócio
 
 ## 1. Objetivos do Projeto
-*Descreva aqui o problema de negócio ou o escopo do problema de dados que deseja resolver.*
+*O objetivo de negócio é prever e mitigar os 
+cancelamentos de assinatura, com base no comportamento dos usuários (logs, tempo 
+de uso etc.), sendo o critério de sucesso prever antes que haja uma leva de 
+cancelamentos e identificando qual perfil de clientes começaram a cancelar e investir 
+em ofertas ou chamar a atenção de clientes no mesmo perfil (filtragem colaborativa).*
 
 ## 2. Avaliação da Situação Atual
 *Premissas, recursos disponíveis e restrições.*
